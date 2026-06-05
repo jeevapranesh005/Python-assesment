@@ -35,9 +35,11 @@ for i in USN:
         fail.append(i)
 
 print("Distinction :",len(dist),"->",dist)
-print("Merit :",len(merit),"->",merit)
+
+print("Merit :",len(merit) ,"->",merit)
+
 print("Pass :",len(Pass),"->",Pass)
-print("Fail :",len(fail),"->",fail)
+print("Fail :",len(fail) ,"->",fail)
 
 avg = total / len(USN)
 

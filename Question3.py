@@ -7,6 +7,7 @@ try:
     data = file.readlines()
 
     lines = len(data)
+    
     words = 0
     chars = 0
     vowels = 0
@@ -44,7 +45,7 @@ try:
     report.write(f"Total Lines : {lines}\n")
     report.write(f"Total Words : {words}\n")
     report.write(f"Total Chars : {chars}\n")
-    report.write(f"Total Vowels : {vowels}\n\n")
+  
 
     report.write(f"INFO:{info} WARNING:{warning} ERROR:{error} CRITICAL:{critical}\n\n")
 

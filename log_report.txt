@@ -1,8 +1,6 @@
 Total Lines : 6
 Total Words : 31
 Total Chars : 239
-Total Vowels : 0
-
 INFO:2 WARNING:1 ERROR:1 CRITICAL:1
 
 --- ALERTS ---
